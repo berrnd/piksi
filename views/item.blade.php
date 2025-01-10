@@ -20,7 +20,7 @@
 		href="{{ $U('/file?folder='. $item['folderIndex'] . '&path=' . urlencode($item['relativePath'])) }}">
 		<div class="text-center position-relative">
 			<button class="btn btn-lg fs-1 btn-primary position-absolute top-50 start-50 translate-middle opacity-75 rounded-pill">
-				<i class="fa-regular fa-circle-play"></i>
+				<i class="fa-solid fa-circle-play"></i>
 			</button>
 			<video class="img-fluid img-thumbnail"
 				preload="metadata">

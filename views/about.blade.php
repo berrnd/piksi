@@ -24,11 +24,11 @@
 				</tr>
 				<tr>
 					<td class="text-end">OS</td>
-					<td><code>{{ $systemInfo['os'] }}</code></td>
+					<td class="text-wrap"><code>{{ $systemInfo['os'] }}</code></td>
 				</tr>
 				<tr>
 					<td class="text-end">Client</td>
-					<td><code>{{ $systemInfo['client'] }}</code></td>
+					<td class="text-wrap"><code>{{ $systemInfo['client'] }}</code></td>
 				</tr>
 			</table>
 		</div>
@@ -44,7 +44,7 @@
 			<div class="small text-muted pt-2">
 				Piksi is a hobby project by
 				<a href="https://berrnd.de"
-					class="text-decoration-none link-dark"
+					class="link-dark"
 					target="_blank">Bernd Bestel</a><br>
 				Created with passion since 2023<br>
 				Life runs on Code

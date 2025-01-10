@@ -18,11 +18,13 @@
 
 	<title>@yield('title') | {{$title}}</title>
 
-	<link href="{{ $U('/packages/@fontsource/open-sans/latin.css?v=', true) }}{{ $version }}"
+	<link href="{{ $U('/packages/@fontsource/roboto/latin.css?v=', true) }}{{ $version }}"
 		rel="stylesheet">
 	<link href="{{ $U('/packages/bootstrap/dist/css/bootstrap.min.css?v=', true) }}{{ $version }}"
 		rel="stylesheet">
-	<link href="{{ $U('/packages/@fortawesome/fontawesome-free/css/all.min.css?v=', true) }}{{ $version }}"
+	<link href="{{ $U('/packages/@fortawesome/fontawesome-free/css/fontawesome.min.css?v=', true) }}{{ $version }}"
+		rel="stylesheet">
+	<link href="{{ $U('/packages/@fortawesome/fontawesome-free/css/solid.min.css?v=', true) }}{{ $version }}"
 		rel="stylesheet">
 	<link href="{{ $U('/piksi.css?v=', true) }}{{ $version }}"
 		rel="stylesheet">
@@ -60,7 +62,7 @@
 
 			<span id="about-link"
 				class="navbar-text small">
-				<a class="show-as-dialog-link text-decoration-none"
+				<a class="show-as-dialog-link discrete-link"
 					href="{{ $U('/about?embedded') }}">{{ $__t('About') }}</a>
 			</span>
 		</div>

@@ -1,20 +1,24 @@
 ﻿body {
-	font-family: 'Open Sans', sans-serif;
+	font-family: 'Roboto', sans-serif;
+}
+
+a:not(.btn):not(.navbar-brand) {
+	color: inherit;
+	text-decoration: underline;
+	text-decoration-style: dotted;
+	text-underline-offset: 0.2rem;
+}
+
+a:not(.btn):not(.navbar-brand):hover {
+	text-decoration: underline;
 }
 
 a.discrete-link {
-	text-decoration: none !important;
 	color: inherit !important;
-	transition: all 0.3s !important;
+	text-decoration: none !important;
 }
 
 a.discrete-link:hover {
-	color: #337ab7 !important;
-	text-decoration: none !important;
-}
-
-a.discrete-link:focus {
-	color: #ab2230 !important;
 	text-decoration: none !important;
 }
 
@@ -32,7 +36,7 @@ a.discrete-link:focus {
 }
 
 .navbar-brand {
-	letter-spacing: -0.12rem;
+	letter-spacing: -0.1rem;
 }
 
 .embedded .hide-when-embedded {
@@ -41,6 +45,10 @@ a.discrete-link:focus {
 
 .media-modal {
 	text-align: center;
+}
+
+.folder-item-count:not(:last-child):after {
+	content: " / ";
 }
 
 /* Make media modals bigger on bigger screens */
@@ -63,8 +71,4 @@ a.discrete-link:focus {
 
 .media-modal .ratio {
 	max-height: calc(100vh - 130px);
-}
-
-.folder-item-count:not(:last-child):after {
-	content: " / ";
 }
