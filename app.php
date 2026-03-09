@@ -4,8 +4,8 @@ use DI\Container as DIContainer;
 use Piksi\Helpers\UrlManager;
 use Piksi\Controllers\ExceptionController;
 use Psr\Container\ContainerInterface as Container;
+use Piksi\Helpers\SlimBladeView;
 use Slim\Factory\AppFactory;
-use Slim\Views\Blade;
 
 // Check base requirements
 require_once __DIR__ . '/helpers/RequirementsChecker.php';
@@ -59,7 +59,7 @@ $app = AppFactory::create();
 $container = $app->getContainer();
 $container->set('view', function (Container $container)
 {
-	return new Blade(__DIR__ . '/views', PIKSI_DATAPATH . '/viewcache');
+	return new SlimBladeView(__DIR__ . '/views', PIKSI_DATAPATH . '/viewcache');
 });
 
 $container->set('UrlManager', function (Container $container)

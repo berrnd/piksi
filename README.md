@@ -48,7 +48,7 @@ Alternatively clone this repository (the `release` branch always references the 
 
 ### Platform support
 
-- PHP 8.2 or 8.3
+- PHP 8.5
   - Required PHP extensions: `fileinfo`, `ctype`, `intl`, `zlib`, `mbstring`
 - Recent Firefox, Chrome or Edge
 
