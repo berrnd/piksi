@@ -3,7 +3,7 @@
 <div align="center">
 <img alt="Logo" height="50" src="https://raw.githubusercontent.com/berrnd/piksi/main/public/img/logo.svg?sanitize=true" />
 <h2>A web-based self-hosted media gallery focused on simplicity.</h2>
-<h3>It displays photos, videos and audios from an album based folder structure in an easy to use yet beautiful way.</h3
+<h3>It displays photos, videos and audios from an album based folder structure in an easy to use yet beautiful way.</h3>
 <em><h4>This is a hobby project by <a href="https://berrnd.de">Bernd Bestel</a></h4></em>
 </div>
 
@@ -67,7 +67,7 @@ You can easily help translating Piksi:
 - Copy `localization/en.po` to e.g. `localization/it.po` to start the italian translation
 - Translate all strings (lines starting with `msgstr`) in the `.po` file
 - Test it by changing the option `LOCALE` in `data/config.php`
-- Submit a pull request if you want to have the translations included for everyone
+- Create a request on the [Issue Tracker](https://github.com/berrnd/piksi/issues/new/choose) and share the `.po` file there if you want to have the translations included for everyone
 
 ## Things worth to know
 
@@ -78,7 +78,7 @@ You can easily help translating Piksi:
 
 ## Contributing / Say Thanks
 
-Any help is welcome, feel free to contribute anything which comes to your mind or see [https://berrnd.de/say-thanks](https://berrnd.de/say-thanks?project=Piksi) if you just want to say thanks.
+See [https://berrnd.de/say-thanks](https://berrnd.de/say-thanks?project=Piksi) if you just want to say thanks or [Contributing](https://github.com/berrnd/piksi?tab=contributing-ov-file#contributing-ov-file) for anything else.
 
 ## Roadmap
 
