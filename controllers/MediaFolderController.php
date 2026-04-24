@@ -19,7 +19,7 @@ class MediaFolderController extends BaseController
 			}
 			else
 			{
-				return $this->render($response, 'overview', [
+				return $this->Render($response, 'overview', [
 					'rootFolders' => $this->getMediaFolderService()->GetRootFolder(),
 					'specialItems' => $this->getMediaFolderService()->GetSpecialItems()
 				]);
@@ -32,7 +32,7 @@ class MediaFolderController extends BaseController
 				$folderIndex = $request->getQueryParams()['folder'];
 				$path = $request->getQueryParams()['path'];
 
-				return $this->render($response, 'folder', [
+				return $this->Render($response, 'folder', [
 					'folderIndex' => $folderIndex,
 					'path' => $path,
 					'items' => $this->getMediaFolderService()->GetFolder($folderIndex, $path)

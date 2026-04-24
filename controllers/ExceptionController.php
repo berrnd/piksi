@@ -49,12 +49,12 @@ class ExceptionController extends BaseApiController
 
 		if ($exception instanceof HttpNotFoundException)
 		{
-			return $this->render($response->withStatus(404), 'errors/404', [
+			return $this->Render($response->withStatus(404), 'errors/404', [
 				'exception' => $exception
 			]);
 		}
 
-		return $this->render($response->withStatus(500), 'errors/500', [
+		return $this->Render($response->withStatus(500), 'errors/500', [
 			'exception' => $exception,
 			'systemInfo' => $this->getApplicationService()->GetSystemInfo()
 		]);

@@ -2,8 +2,8 @@
 
 namespace Piksi\Middleware;
 
-use Piksi\Services\ApplicationService;
 use DI\Container;
+use Piksi\Services\ApplicationService;
 
 class BaseMiddleware
 {

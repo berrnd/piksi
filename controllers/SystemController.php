@@ -9,7 +9,7 @@ class SystemController extends BaseController
 {
 	public function About(Request $request, Response $response, array $args)
 	{
-		return $this->render($response, 'about', [
+		return $this->Render($response, 'about', [
 			'systemInfo' => $this->getApplicationService()->GetSystemInfo(),
 			'versionInfo' => $this->getApplicationService()->GetInstalledVersion()
 		]);

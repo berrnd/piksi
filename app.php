@@ -1,10 +1,10 @@
 <?php
 
 use DI\Container as DIContainer;
-use Piksi\Helpers\UrlManager;
 use Piksi\Controllers\ExceptionController;
-use Psr\Container\ContainerInterface as Container;
 use Piksi\Helpers\SlimBladeView;
+use Piksi\Helpers\UrlManager;
+use Psr\Container\ContainerInterface as Container;
 use Slim\Factory\AppFactory;
 
 // Check base requirements

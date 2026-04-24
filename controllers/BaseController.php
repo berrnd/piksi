@@ -37,7 +37,7 @@ class BaseController
 		return MediaFolderService::getInstance();
 	}
 
-	protected function render($response, $page, $data = [])
+	protected function Render($response, $page, $data = [])
 	{
 		$container = $this->AppContainer;
 
@@ -74,6 +74,6 @@ class BaseController
 		}
 		$this->View->set('title', $title);
 
-		return $this->View->render($response, $page, $data);
+		return $this->View->Render($response, $page, $data);
 	}
 }
