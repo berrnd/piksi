@@ -10,9 +10,9 @@ for /f "tokens=*" %%a in ('jq .Version versiontemp.json --raw-output') do set ve
 del versiontemp.json
 
 del "%releasePath%\piksi_%version%.zip"
-7za a -r "%releasePath%\piksi_%version%.zip" "%projectPath%\*" -xr!.* -xr!composer.json -xr!composer.lock -xr!package.json -xr!yarn.lock
-7za a "%releasePath%\piksi_%version%.zip" "%projectPath%\public\.htaccess"
-7za rn "%releasePath%\piksi_%version%.zip" .htaccess public\.htaccess
-7za d "%releasePath%\piksi_%version%.zip" data\*.* data\viewcache\*
-7za a "%releasePath%\piksi_%version%.zip" "%projectPath%\data\.htaccess"
-7za rn "%releasePath%\piksi_%version%.zip" .htaccess data\.htaccess
+7z a -r "%releasePath%\piksi_%version%.zip" "%projectPath%\*" -xr!.* -xr!composer.json -xr!composer.lock -xr!package.json -xr!yarn.lock
+7z a "%releasePath%\piksi_%version%.zip" "%projectPath%\public\.htaccess"
+7z rn "%releasePath%\piksi_%version%.zip" .htaccess public\.htaccess
+7z d "%releasePath%\piksi_%version%.zip" data\*.* data\viewcache\*
+7z a "%releasePath%\piksi_%version%.zip" "%projectPath%\data\.htaccess"
+7z rn "%releasePath%\piksi_%version%.zip" .htaccess data\.htaccess
