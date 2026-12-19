@@ -1,13 +1,13 @@
 {
 	"require": {
 		"php": "8.5.*",
-		"slim/slim": "^4.11",
-		"slim/psr7": "^1.6",
-		"slim/http": "^1.3",
+		"slim/slim": "^4.0",
+		"slim/psr7": "^1.0",
+		"slim/http": "^1.0",
 		"php-di/php-di": "^7.0",
 		"gettext/gettext": "dev-4.x-fork",
-		"webman/blade": "^1.5",
-		"ramsey/uuid": "^4.9"
+		"webman/blade": "^1.0",
+		"ramsey/uuid": "^4.0"
 	},
 	"repositories": [
 		{
