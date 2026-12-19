@@ -1,7 +1,7 @@
 ## Questions / Help / Bug Reports / Feature Requests
 &rarr; [Issue Tracker](https://github.com/berrnd/piksi/issues/new/choose)
 
-## Say thanks
+## Say Thanks
 &rarr; [https://berrnd.de/say-thanks](https://berrnd.de/say-thanks?project=Piksi)
 
 ## Translations

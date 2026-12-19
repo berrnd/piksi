@@ -33,7 +33,7 @@ to make those family memories of yesterday accessible on devices of today, but w
 
 Please use the [Issue Tracker](https://github.com/berrnd/piksi/issues/new/choose) for any requests.
 
-## How to install
+## How to Install
 
 Piksi is technically a pretty simple PHP application, so the basic notes to get it running are:
 
@@ -46,13 +46,13 @@ Piksi is technically a pretty simple PHP application, so the basic notes to get 
 
 Alternatively clone this repository (the `release` branch always references the latest released version) and install Composer and Yarn dependencies manually.
 
-### Platform support
+### Platform Support
 
 - PHP 8.5
   - Required PHP extensions: `fileinfo`, `ctype`, `intl`, `zlib`, `mbstring`
 - Recent Firefox, Chrome or Edge
 
-## How to update
+## How to Update
 
 - Overwrite everything with the [latest release ZIP](https://github.com/berrnd/piksi/releases/latest) while keeping the `data` directory
 - Check `config-dist.php` for new configuration options and add them to your `data/config.php` where appropriate (the default values from `config-dist.php` will be used for not in `data/config.php` defined settings)
@@ -71,7 +71,7 @@ You can easily help translating Piksi:
 
 ## Things worth to know
 
-### Adding your own CSS or JS without to have to modify the application itself
+### Custom JS / CSS
 
 - When the file `data/custom_js.html` exists, the contents of the file will be added just before `</body>` (end of body) on every page
 - When the file `data/custom_css.html` exists, the contents of the file will be added just before `</head>` (end of head) on every page
